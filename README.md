@@ -1,16 +1,42 @@
 ## Hi there 👋
 
-<!--
-**Aggapo/Aggapo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋 I'm Angeliki Apostolopoulou
 
-Here are some ideas to get you started:
+🎓 4th year Computer Science student at Athens University of Economics and Business (AUEB)  
+🌍 Erasmus student at Freie Universität Berlin (2025–2026)  
+📊 Interested in databases, data analysis, algorithms and machine learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Technologies
+
+- Python
+- Java
+- SQL / PostgreSQL
+- Pandas
+- Git & GitHub
+- HTML / CSS
+
+---
+
+## 📂 Featured Project
+
+### GDSC Database System
+
+Relational database implementation and ETL pipeline for the **GDSC1000 pharmacogenomics dataset**.
+
+Tech stack:
+- PostgreSQL
+- Python
+- SQLAlchemy
+- Pandas
+
+🔗 Repository  
+https://github.com/Aggapo/Base_project
+
+---
+
+## 📫 Contact
+
+LinkedIn  
+www.linkedin.com/in/angeliki-apostolopoulou-47a9913a2
